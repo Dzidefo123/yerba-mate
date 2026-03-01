@@ -1,0 +1,18 @@
+Metric,Value
+R² (Baseline),0.8445
+R² (Enhanced),0.9181
+R² Improvement,+0.0736
+R² Improvement (%),+8.71%
+RMSE (Baseline),3.1199
+RMSE (Enhanced),2.2641
+RMSE Improvement,+0.8558
+MAE (Baseline),2.3826
+MAE (Enhanced),1.7087
+CV R² Mean (Baseline),0.5707
+CV R² Std (Baseline),0.1412
+CV R² Mean (Enhanced),0.3858
+CV R² Std (Enhanced),0.1782
+Light Features Importance (%),45.8%
+Sample Size,44
+Baseline Features Count,4
+Enhanced Features Count,11

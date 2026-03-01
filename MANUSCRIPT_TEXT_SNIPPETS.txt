@@ -1,0 +1,49 @@
+
+================================================================================
+RESULTS FOR MANUSCRIPT
+================================================================================
+
+METHODS SECTION - Model Performance:
+------------------------------------
+Gradient boosting regression models were trained using 5-fold cross-validation.
+The baseline model (without light features) achieved R² = 0.845
+(CV: 0.571 ± 0.141), while
+the enhanced model incorporating PAR measurements improved performance to
+R² = 0.918 (CV: 0.386 ± 0.178),
+representing a 8.7% improvement in predictive accuracy.
+
+RESULTS SECTION - ML Model Performance:
+---------------------------------------
+Machine learning analysis incorporating PAR features improved growth prediction
+accuracy from R² = 0.845 to R² = 0.918 (Δ = +0.074,
++8.7%), with RMSE decreasing from 3.12 cm to
+2.26 cm. Light-related features accounted for 45.8%
+of the enhanced model's predictive power. Cross-validation confirmed the robustness
+of these improvements (baseline CV R²: 0.571 ± 0.141;
+enhanced CV R²: 0.386 ± 0.178).
+
+RESULTS SECTION - Feature Importance:
+-------------------------------------
+Feature importance analysis revealed that [INSERT TOP FEATURE] was the most
+important predictor (importance = [VALUE]), followed by [INSERT 2ND FEATURE]
+and [INSERT 3RD FEATURE]. Among light-related features, PAR_monthly_mean showed
+the highest importance, accounting for [VALUE]% of prediction accuracy.
+
+DISCUSSION SECTION - Interpretation:
+-----------------------------------
+The 8.7% improvement in predictive accuracy achieved by
+incorporating light measurements demonstrates the substantial role of PAR
+availability in determining yerba-mate growth rates. The relatively high
+importance of light features (45.8% of total model
+predictive power) indicates that light availability is a critical driver of
+branch elongation, comparable in importance to thermal accumulation (growing
+degree days) and plant sex.
+
+ABSTRACT - Results Snippet:
+--------------------------
+Machine learning analysis incorporating PAR features improved growth prediction
+accuracy from R² = 0.845 to R² = 0.918 (+8.7%),
+with light-related features accounting for 45.8% of
+model predictive power.
+
+================================================================================

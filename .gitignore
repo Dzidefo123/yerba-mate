@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Debug / temp files
+cell56_debug.txt
+cell56_output.txt
+slash_n_lines.txt
+
+# Claude internal
+.claude/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
